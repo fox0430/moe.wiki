@@ -1,5 +1,7 @@
 ## Exiting
 
+check command bar  
+
 :w - write file  
 :q - quit  
 :wq - write file and quit  
@@ -11,6 +13,8 @@ h - ←
 j - ↓  
 k - ↑  
 l - →  
+gg - move first line  
+G - move last line  
 
 i - start insert mode  
 o - insert new line and start insert mode  
@@ -21,3 +25,8 @@ x - delete current character
 
 yy - yank a line
 p - past the clipboard
+
+## Other
+
+:! shell command - shell command execution  
+:e filename - open file
