@@ -1,1 +1,3 @@
-Welcome to the moe wiki!
+Welcome to the moe wiki!  
+  
+開発中です～
