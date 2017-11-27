@@ -1,3 +1,7 @@
+## compile
+moe is use curses. It is necessary to link curses.　　
+you can compile by executing compile.sh　　
+
 ## Exiting
 
 check command bar  
