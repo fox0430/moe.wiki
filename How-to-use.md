@@ -15,10 +15,14 @@ k - ↑
 l - →  
 gg - move first line  
 G - move last line  
+0 - (zero) first of the line
+$ - end of the line
 
 i - start insert mode  
 o - insert new line and start insert mode  
-a - append after the cursor and start insert mode
+a - append after the cursor and start insert mode  
+r - replace character at cursor  
+
 
 dd - delete a line  
 x - delete current character  
