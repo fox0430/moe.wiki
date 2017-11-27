@@ -2,6 +2,10 @@
 moe is use curses. You need to link curses.  
 You can compile by executing compile.sh　　
 
+## Overview
+moe adopts mode like vim and keybinding like vim.  
+You can easily adapt if you have used vim or vi.
+
 ## Exiting
 
 check command bar  
