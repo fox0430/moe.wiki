@@ -15,7 +15,7 @@ k - ↑
 l - →  
 gg - move first line  
 G - move last line  
-0 - (zero) first of the line
+0 - (zero) first of the line  
 $ - end of the line
 
 i - start insert mode  
