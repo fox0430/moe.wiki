@@ -1,5 +1,5 @@
-## compile
-moe is use curses. It is necessary to link curses.  
+## Compile
+moe is use curses. You need to link curses.  
 You can compile by executing compile.sh　　
 
 ## Exiting
