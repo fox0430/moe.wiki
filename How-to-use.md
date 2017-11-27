@@ -23,8 +23,8 @@ a - append after the cursor and start insert mode
 dd - delete a line  
 x - delete current character  
 
-yy - yank a line
-p - past the clipboard
+yy - yank a line  
+p - past the clipboard  
 
 ## Insert mode  
 
