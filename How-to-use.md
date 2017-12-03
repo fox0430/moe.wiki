@@ -30,6 +30,8 @@ i - start insert mode
 o - insert new line and start insert mode  
 a - append after the cursor and start insert mode  
 r - replace character at cursor  
+A - same $a  
+I - same 0a  
 
 
 dd - delete a line  
