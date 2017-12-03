@@ -1,6 +1,6 @@
 ## Compile
 moe is use curses. You need to link curses.  
-You can compile by executing compile.sh　　
+You can compile by executing compile.sh  
 
 ## Overview
 moe adopts mode like vim and keybinding like vim.  
