@@ -1,3 +1,3 @@
 Welcome to the moe wiki!  
   
-開発中です～
+開発中ですぅ～
