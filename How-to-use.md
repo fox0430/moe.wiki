@@ -21,24 +21,24 @@ h - ←
 j - ↓  
 k - ↑  
 l - →  
-gg - move first line  
-G - move last line  
+gg - move to the first line  
+G - move to the last line  
 0 - (zero) first of the line  
 $ - end of the line
 
 i - start insert mode  
 o - insert new line and start insert mode  
 a - append after the cursor and start insert mode  
-r - replace character at cursor  
-A - same $a  
-I - same 0a  
+r - replace a character at the cursor  
+A - same as $a  
+I - same as 0a  
 
 
 dd - delete a line  
 x - delete current character  
 
 yy - yank a line  
-p - past the clipboard  
+p - paste the clipboard  
 
 ## Insert mode  
 
