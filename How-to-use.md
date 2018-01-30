@@ -21,6 +21,8 @@ h - ←
 j - ↓  
 k - ↑  
 l - →  
+Page Up - page up  
+Page Down - page down  
 gg - move to the first line  
 G - move to the last line  
 0 - (zero) first of the line  
