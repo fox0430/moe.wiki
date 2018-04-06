@@ -1,5 +1,5 @@
 ## Compile
-moe uses ncurses, so you need to link it when you compile moe.   
+moe uses ncurses, so you need to link it when compiling moe.   
 To compile, use the following command in the project's directory:  
 ```bash
 $ ./compile.sh
