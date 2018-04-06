@@ -46,6 +46,10 @@ p - paste the clipboard
 
 Esc - start normal mode
 
+## File manager mode  
+
+D - delete file  
+
 ## Other
 
 :! shell command - shell command execution  
