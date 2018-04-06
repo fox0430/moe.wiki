@@ -1,9 +1,13 @@
 ## Compile
-moe is use curses. You need to link curses.  
-You can compile by executing compile.sh  
+moe uses ncurses, so you need to link it when you compile moe.   
+To compile, use the following command in the project's directory:  
+```bash
+$ ./compile.sh
+```
+
 
 ## Overview
-moe adopts mode like vim and keybinding like vim.  
+moe adopts the mode and keybinding like vim.  
 You can easily adapt if you have used vim or vi.
 
 ## Exiting
@@ -29,7 +33,7 @@ G - move to the last line
 $ - end of the line
 
 i - start insert mode  
-o - insert new line and start insert mode  
+o - insert a new line and start insert mode  
 a - append after the cursor and start insert mode  
 r - replace a character at the cursor  
 A - same as $a  
