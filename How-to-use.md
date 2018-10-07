@@ -57,8 +57,8 @@ Esc - start normal mode
 
 ## Filer mode  
 
-D - delete file
-g - go to top of list
+D - delete file  
+g - go to top of list  
 G - go to last of list  
 
 ## Ex mode
