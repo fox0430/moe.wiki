@@ -14,7 +14,6 @@ $ cd moe
 $ nimble build
 ```
 
-
 ## Overview
 moe adopts the mode and keybinding like vim.  
 You can easily adapt if you have used vim or vi.
@@ -69,6 +68,7 @@ Esc - start normal mode
 D - delete file  
 g - go to top of list  
 G - go to last of list  
+i - detail information
 
 ## Ex mode
 
