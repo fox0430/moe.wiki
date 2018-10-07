@@ -1,9 +1,17 @@
-## Compile
+## Install and compile
 We recommend using nimble.  
-moe uses ncurses, so you need to link it when compiling moe.   
-To compile, use the following command in the project's directory:  
 ```bash
-$ ./compile.sh
+$ nimble install https://github.com/fox0430/moe
+```
+If you want to compile
+```bash
+$ git clone https://github.com/fox0430/moe
+```
+```bash
+$ cd moe
+```  
+```bash
+$ nimble build
 ```
 
 
