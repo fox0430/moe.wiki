@@ -25,12 +25,15 @@ h - ←
 j - ↓  
 k - ↑  
 l - →  
+\+ - same as j  
+\- - same as k  
 Page Up - page up  
 Page Down - page down  
 gg - move to the first line  
 G - move to the last line  
 0 - (zero) first of the line  
-$ - end of the line
+$ - end of the line  
+\^ - same as 0  
 
 i - start insert mode  
 o - insert a new line and start insert mode  
@@ -39,6 +42,8 @@ r - replace a character at the cursor
 A - same as $a  
 I - same as 0a  
 
+\> - indent  
+\< - unindent
 
 dd - delete a line  
 x - delete current character  
