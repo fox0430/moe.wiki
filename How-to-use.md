@@ -55,11 +55,14 @@ p - paste the clipboard
 
 Esc - start normal mode
 
-## File manager mode  
+## Filer mode  
 
-D - delete file  
+D - delete file
+g - go to top of list
+G - go to last of list  
 
-## Other
+## Ex mode
 
 :! shell command - shell command execution  
 :e filename - open file
+/ keyword - search file or directory (Filer mode only)
