@@ -64,5 +64,5 @@ G - go to last of list
 ## Ex mode
 
 :! shell command - shell command execution  
-:e filename - open file
+:e filename - open file  
 / keyword - search file or directory (Filer mode only)
