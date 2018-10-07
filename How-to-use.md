@@ -65,4 +65,4 @@ G - go to last of list
 
 :! shell command - shell command execution  
 :e filename - open file  
-/ keyword - search file or directory (Filer mode only)
+/keyword - search file or directory (Filer mode only)
