@@ -1,4 +1,5 @@
 ## Compile
+We recommend using nimble.  
 moe uses ncurses, so you need to link it when compiling moe.   
 To compile, use the following command in the project's directory:  
 ```bash
