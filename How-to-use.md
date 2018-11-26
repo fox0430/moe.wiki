@@ -74,4 +74,5 @@ i - detail information
 
 :! shell command - shell command execution  
 :e filename - open file  
-/keyword - search file or directory (Filer mode only)
+/keyword - search text, file or directory  
+:%s/keyword1/keyword2/ - replace text (normal mode only)
