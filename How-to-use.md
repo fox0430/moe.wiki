@@ -59,6 +59,9 @@ x - delete current character
 yy - yank a line  
 p - paste the clipboard  
 
+n - repeat search in same direction  
+N - repeat search in opposite direction  
+
 ## Insert mode  
 
 Esc - start normal mode
