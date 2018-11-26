@@ -53,8 +53,8 @@ I - same as 0a
 \> - indent  
 \< - unindent
 
-dd - delete a line  
-x - delete current character  
+dd - delete(cut) a line  
+x - delete(cut) current character  
 
 yy - yank a line  
 p - paste the clipboard  
