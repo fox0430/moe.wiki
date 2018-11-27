@@ -1,7 +1,7 @@
 ## Install and compile
 We recommend using nimble.  
 ```bash
-$ nimble install https://github.com/fox0430/moe
+$ nimble install moe
 ```
 If you want to compile
 ```bash
