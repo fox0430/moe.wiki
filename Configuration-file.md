@@ -7,15 +7,18 @@ You can use the example > https://github.com/fox0430/moe/blob/master/example/moe
 
 # Setting items
 ## Standard Table
-Display line numbers (bool)
+Display line numbers (bool)  
+default is true
 ```
 number
 ```
-Display status bar (bool)
+Display status bar (bool)  
+default is true  
 ```
 statusBar
 ```
-Enable syntax highlighting (bool)
+Enable syntax highlighting (bool)  
+default is true  
 ```
 syntax
 ```
@@ -24,11 +27,13 @@ default is 2
 ```
 tabStop
 ```
-Automatic closing brackets (bool)
+Automatic closing brackets (bool)  
+default is true  
 ```
 autoCloseParen
 ```
-Automatic indentation (bool)
+Automatic indentation (bool)  
+default is true  
 ```
 autoIndent
 ```
