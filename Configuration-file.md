@@ -59,6 +59,7 @@ insertModeCursor
 ## StatusBar table
 Set items displayed in the status bar
   
+  
 Display current mode (bool)  
 default is true
 ```
