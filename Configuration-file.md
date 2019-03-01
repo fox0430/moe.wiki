@@ -37,7 +37,7 @@ default is true
 ```
 autoIndent
 ```
-Set cursor shape of the terminal emulator you are using (String)  
+Set cursor shape of the terminal emulator you are using (String)
 ```"block"``` or ```"ibeam"```  
 default is block
 ```
