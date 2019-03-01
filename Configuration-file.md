@@ -31,18 +31,21 @@ Automatic indentation (bool)
 ```
 autoIndent
 ```
-Set cursor shape of the terminal emulator you are using (String)
-```"block"``` or ```"ibeam"```
+Set cursor shape of the terminal emulator you are using (String)  
+```"block"``` or ```"ibeam"```  
+default is block
 ```
 defaultCursor
 ```
 Set cursor shape in normal mode (String)
-```"block"``` or ```"ibeam"```
+```"block"``` or ```"ibeam"```  
+default is ibeam
 ```
 normalModeCursor
 ```
 Set cursor shape in insert mode (String)
-```"block"``` or ```"ibeam"```
+```"block"``` or ```"ibeam"```  
+default is ibeam
 ```
 insertModeCursor
 ```
