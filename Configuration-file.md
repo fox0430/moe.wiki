@@ -57,8 +57,38 @@ insertModeCursor
 ```
 
 ## StatusBar table
-Display current mode (true)  
+Display current mode (bool)  
+default is true
 ```
 mode
 ```
-
+Display edit history mark (bool)  
+default is true  
+```
+chanedMark
+```
+Display line info (bool)  
+default is true  
+```
+line
+```
+Display column info (bool)  
+default is ture  
+```
+column
+```
+Display character encoding (bool)  
+default is true
+```
+encoding
+```
+Display language (bool)  
+default is true  
+```
+language
+```
+Display file location (bool)  
+default is true  
+```
+directory
+```
