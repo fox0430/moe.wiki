@@ -39,7 +39,7 @@ defaultCursor
 ```
 Set cursor shape in normal mode (String)
 ```"block"``` or ```"ibeam"```  
-default is ibeam
+default is block
 ```
 normalModeCursor
 ```
