@@ -19,7 +19,8 @@ Enable syntax highlighting (bool)
 ```
 syntax
 ```
-Set tab width (Integer) 
+Set tab width (Integer)  
+default is 2  
 ```
 tabStop
 ```
