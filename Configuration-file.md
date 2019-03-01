@@ -5,4 +5,44 @@ The location is
 ```
 You can use the example > https://github.com/fox0430/moe/blob/master/example/moerc.toml
 
-## 
+# Setting items
+## Standard Table
+Display line numbers (bool)
+```
+number
+```
+Display status bar (bool)
+```
+statusBar
+```
+Enable syntax highlighting (bool)
+```
+syntax
+```
+Set tab width (Integer) 
+```
+tabStop
+```
+Automatic closing brackets (bool)
+```
+autoCloseParen
+```
+Automatic indentation (bool)
+```
+autoIndent
+```
+Set default cursor shape of the terminal emulator you are using (String)
+```"block"``` or ```"ibeam"```
+```
+defaultCursor
+```
+Set cursor shape in normal mode (String)
+```"block"``` or ```"ibeam"```
+```
+normalModeCursor
+```
+Set cursor shape in insert mode (String)
+```"block"``` or ```"ibeam"```
+```
+insertModeCursor
+```
