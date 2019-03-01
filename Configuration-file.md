@@ -6,7 +6,7 @@ The location is
 You can use the example > https://github.com/fox0430/moe/blob/master/example/moerc.toml
 
 # Setting items
-## Standard Table
+## Standard table
 Display line numbers (bool)  
 default is true
 ```
@@ -55,3 +55,10 @@ default is ibeam
 ```
 insertModeCursor
 ```
+
+## StatusBar table
+Display current mode (true)  
+```
+mode
+```
+
