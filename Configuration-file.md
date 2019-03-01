@@ -31,7 +31,7 @@ Automatic indentation (bool)
 ```
 autoIndent
 ```
-Set default cursor shape of the terminal emulator you are using (String)
+Set cursor shape of the terminal emulator you are using (String)
 ```"block"``` or ```"ibeam"```
 ```
 defaultCursor
