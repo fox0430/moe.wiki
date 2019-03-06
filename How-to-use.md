@@ -1,3 +1,8 @@
+## Overview
+moe adopts the mode and keybinding like vim.  
+You can easily adapt if you have used vim or vi.  
+Currently you can use normal mode, insert mode, ex mode.  
+
 ## Install and compile
 We recommend using nimble.  
 ```bash
@@ -13,11 +18,6 @@ $ cd moe
 ```bash
 $ nimble build
 ```
-
-## Overview
-moe adopts the mode and keybinding like vim.  
-You can easily adapt if you have used vim or vi.  
-Currently you can use normal mode, insert mode, ex mode.  
 
 ## Exiting
 
