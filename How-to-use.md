@@ -36,6 +36,8 @@ k - ↑
 l - →  
 \+ - same as j  
 \- - same as k  
+w - move forwards to the start of a word  
+e - move forwards to the end of a word  
 Page Up - page up  
 Page Down - page down  
 gg - move to the first line  
