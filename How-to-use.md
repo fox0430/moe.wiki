@@ -57,11 +57,16 @@ I - same as 0a
 dd - delete(cut) a line  
 x - delete(cut) current character  
 
-yy - yank a line  
+yy - copy a line  
 p - paste the clipboard  
 
 n - repeat search in same direction  
 N - repeat search in opposite direction  
+
+## Visual mode
+
+'d' or 'x' - delete(cut) text  
+y - copy text  
 
 ## Insert mode  
 
