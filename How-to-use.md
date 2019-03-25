@@ -1,7 +1,7 @@
 ## Overview
 moe adopts the mode and keybinding like vim.  
 You can easily adapt if you have used vim or vi.  
-Currently you can use normal mode, insert mode, ex mode.  
+Currently you can use normal mode, visual mode, insert mode, ex mode, filer mode.  
 
 ## Install and compile
 We recommend using nimble.  
