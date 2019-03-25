@@ -1,7 +1,7 @@
 ## Overview
 moe adopts the mode and keybinding like vim.  
 You can easily adapt if you have used vim or vi.  
-Currently you can use normal mode, visual mode, insert mode, ex mode, filer mode.  
+Currently you can use normal mode, visual mode, replace mode, insert mode, ex mode, filer mode.  
 
 ## Install and compile
 We recommend using nimble.  
@@ -46,6 +46,8 @@ G - move to the last line
 $ - end of the line  
 \^ - same as 0  
 
+v - start visual mode  
+r - start replace mode  
 i - start insert mode  
 o - insert a new line and start insert mode  
 a - append after the cursor and start insert mode  
@@ -69,6 +71,11 @@ N - repeat search in opposite direction
 
 'd' or 'x' - delete(cut) text  
 y - copy text  
+Esc - start normal mode
+
+## Replace mode
+
+Esc - start normal mode   
 
 ## Insert mode  
 
