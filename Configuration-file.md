@@ -8,9 +8,9 @@ You can use the example -> https://github.com/fox0430/moe/blob/master/example/mo
 # Setting items
 ## Standard table
 
-Color theme (String)
-default is ```vivid```.  
-```vivid``` or ```dark``` or ```light```
+Color theme (String)  
+default is ```"vivid"```.
+```"vivid"``` or ```"dark"``` or ```"light"```
 ```
 theme
 ```
