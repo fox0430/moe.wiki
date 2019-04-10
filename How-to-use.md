@@ -38,6 +38,7 @@ check command bar
 ```-``` - same as k  
 ```w``` - move forwards to the start of a word  
 ```e``` - move forwards to the end of a word  
+```b``` - move backwards to the start of a word
 ```Page Up``` - page up  
 ```Page Down``` - page down  
 ```gg``` - move to the first line  
