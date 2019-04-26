@@ -102,3 +102,5 @@ check command bar
 ```ls``` - Display all buffer  
 ```bprev``` - Switch to the previous buffer  
 ```bnext``` - Switch to the next buffer  
+```bfirst``` - Switch to the first buffer  
+```blast``` - Switch to the last buffer  
