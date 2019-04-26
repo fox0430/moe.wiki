@@ -92,9 +92,13 @@ check command bar
 ## Ex mode
 
 ```:! shell command``` - shell command execution  
+
 ```:e filename``` - open file  
+
 ```/keyword``` - search text, file or directory  
+
 ```:%s/keyword1/keyword2/``` - replace text (normal mode only)  
+
 ```ls``` - Display all buffer  
 ```bprev``` - Switch to the previous buffer  
 ```bnext``` - Switch to the next buffer  
