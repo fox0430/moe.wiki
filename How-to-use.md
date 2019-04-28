@@ -104,3 +104,5 @@ check command bar
 ```bnext``` - Switch to the next buffer  
 ```bfirst``` - Switch to the first buffer  
 ```blast``` - Switch to the last buffer  
+
+```vs``` - Split window  
