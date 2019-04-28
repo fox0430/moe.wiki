@@ -68,6 +68,9 @@ check command bar
 ```n``` - repeat search in same direction  
 ```N``` - repeat search in opposite direction  
 
+```L``` - move next window ! Will be change next version !  
+```H``` - move prev window ! Will be change next version !  
+
 ## Visual mode
 
 ```d``` or ```x``` - delete(cut) text  
