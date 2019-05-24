@@ -72,6 +72,13 @@ check command bar
 ```Ctrl-k``` - move next window  
 ```Ctrl-j``` - move prev window  
 
+```z.``` - center the screen on the cursor  
+```zt``` - scroll the screen so the cursor is at the top  
+```zb``` - scroll the screen so the cursor is at the bottom  
+
+```ZZ``` - write current file and exit  
+```ZQ``` - same as ":q!"  
+
 ## Visual mode
 
 ```d``` or ```x``` - delete(cut) text  
