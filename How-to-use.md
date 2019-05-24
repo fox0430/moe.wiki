@@ -69,7 +69,7 @@ check command bar
 ```n``` - repeat search in same direction  
 ```N``` - repeat search in opposite direction  
 
-```Ctrl-k`` - move next window  
+```Ctrl-k``` - move next window  
 ```Ctrl-j``` - move prev window  
 
 ## Visual mode
