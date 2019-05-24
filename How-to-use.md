@@ -77,8 +77,10 @@ check command bar
 ```d``` or ```x``` - delete(cut) text  
 ```y``` - copy text  
 ```r``` - replace character  
+
 ```>``` - indent  
 ```<``` - unindent  
+
 ```Esc``` - start normal mode
 
 ## Replace mode
