@@ -48,6 +48,7 @@ check command bar
 ```^``` - same as 0  
 
 ```v``` - start visual mode  
+```Ctrl-v``` start visual block mode  
 ```r``` - start replace mode  
 ```i``` - start insert mode  
 ```o``` - insert a new line and start insert mode  
@@ -75,6 +76,9 @@ check command bar
 
 ```d``` or ```x``` - delete(cut) text  
 ```y``` - copy text  
+```r``` - replace character  
+```>``` - indent  
+```<``` - unindent  
 ```Esc``` - start normal mode
 
 ## Replace mode
