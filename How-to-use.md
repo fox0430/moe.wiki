@@ -47,6 +47,9 @@ check command bar
 ```$``` - end of the line  
 ```^``` - same as 0  
 
+```u``` - undo  
+```Ctrl-r``` - redo  
+
 ```v``` - start visual mode  
 ```Ctrl-v``` start visual block mode  
 ```r``` - start replace mode  
