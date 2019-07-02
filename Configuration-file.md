@@ -102,3 +102,6 @@ default is true
 ```
 directory
 ```
+
+## Color and theme
+coming soon...
